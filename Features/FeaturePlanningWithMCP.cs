@@ -3,6 +3,8 @@ using Azure.Core.Pipeline;
 using Microsoft.Agents.AI;
 using Microsoft.Extensions.AI;
 using Microsoft_Agent_Framework;
+using Microsoft_Agent_Framework.Helpers;
+using Microsoft_Agent_Framework.Prompts;
 using Microsoft_Agent_Framework.Tools;
 using ModelContextProtocol.Client;
 using System.Text;

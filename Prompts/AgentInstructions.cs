@@ -2,7 +2,7 @@
 using System.Collections.Generic;
 using System.Text;
 
-namespace Microsoft_Agent_Framework
+namespace Microsoft_Agent_Framework.Prompts
 {
     public static class AgentInstructions
     {

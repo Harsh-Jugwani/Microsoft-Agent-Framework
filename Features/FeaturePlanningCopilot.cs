@@ -1,7 +1,8 @@
 ﻿using Azure.AI.OpenAI;
 using Microsoft.Agents.AI;
 using Microsoft.Extensions.AI;
-using Microsoft_Agent_Framework;
+using Microsoft_Agent_Framework.Helpers;
+using Microsoft_Agent_Framework.Prompts;
 
 public static class FeaturePlanningCopilot
 {

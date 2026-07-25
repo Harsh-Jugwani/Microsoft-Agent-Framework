@@ -1,6 +1,6 @@
 using Azure;
 
-namespace Microsoft_Agent_Framework;
+namespace Microsoft_Agent_Framework.Helpers;
 
 public static class AIConfig
 {

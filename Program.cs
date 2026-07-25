@@ -16,10 +16,10 @@ while (true)
     Console.WriteLine("  3. Sample 03 - Feature Planning with Tools");
     Console.WriteLine("  4. Sample 04 - Feature Planning with MCP (GitHub)");
     Console.WriteLine();
-    //Console.WriteLine("  Chapter 2: Feature Design Team (Workflows)");
-    //Console.WriteLine("  ─────────────────────────────────────────────");
-    //Console.WriteLine("  5. Sample 05 - Feature Design Team (Mock Skeleton)");
-    //Console.WriteLine();
+    Console.WriteLine("  Chapter 2: Feature Design Team (Workflows)");
+    Console.WriteLine("  ─────────────────────────────────────────────");
+    Console.WriteLine("  5. Sample 05 - Feature Design Team (Mock Skeleton)");
+    Console.WriteLine();
     Console.WriteLine("  q. Quit");
     Console.WriteLine();
     Console.Write("Enter your choice: ");
@@ -53,12 +53,9 @@ while (true)
             case "4":
                 await FeaturePlanningWithMCP.RunAsync();
                 break;
-            //case "5":
-            //    await FeatureWorkflow.ExecuteAsync(isMock: true);
-            //    break;
-            //case "6":
-            //    await FeatureWorkflow.ExecuteAsync(isMock: false);
-            //    break;
+            case "5":
+                await FeatureWorkflow.ExecuteAsync();
+                break;
             default:
                 Console.WriteLine("❌ Invalid choice. Please try again.");
                 break;
