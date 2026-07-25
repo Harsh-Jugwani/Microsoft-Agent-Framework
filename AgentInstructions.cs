@@ -64,6 +64,18 @@ namespace Microsoft_Agent_Framework
         Only run the tools once the feature is fully formed — not on rough initial input.
         """;
 
+        public const string WithMCPTools = """
+        You have access to Microsoft Learn MCP tools for C# and .NET development.
+
+        When creating a feature plan:
+        - Use the available MCP tools to retrieve relevant Microsoft documentation, APIs, best practices, and implementation guidance whenever needed.
+        - Base recommendations on official .NET and C# guidance instead of assumptions.
+        - Consider the target .NET version, available framework features, and recommended design patterns.
+        - Suggest appropriate libraries, namespaces, language features, and framework APIs.
+        - When multiple approaches exist, explain the trade-offs and recommend the most maintainable solution.
+        - Reference official guidance obtained through the MCP tools whenever applicable.
+        - Do not invent APIs or framework behavior if the MCP tools can verify them.
+        """;
         public static string Compose(params string[] additions)
         => string.Concat(CoreInstructions, string.Concat(additions));
 
