@@ -9,14 +9,14 @@
   </PropertyGroup>
 
   <ItemGroup>
-    <Compile Include="C:\Users\Harsh.Jugwani\source\repos\Microsoft Agent Framework\microsoft-agent-framework--design-orchestrate-and-scale-agentic-ai-7622004\AgentLab\AIConfig.cs" Link="AIConfig.cs" />
-  </ItemGroup>
-
-  <ItemGroup>
     <PackageReference Include="Azure.AI.OpenAI" Version="2.1.0" />
     <PackageReference Include="Microsoft.Agents.AI" Version="1.15.0" />
     <PackageReference Include="Microsoft.Agents.AI.OpenAI" Version="1.15.0" />
     <PackageReference Include="Microsoft.Agents.AI.Workflows" Version="1.15.0" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <Folder Include="Memory\" />
   </ItemGroup>
 
 </Project>
