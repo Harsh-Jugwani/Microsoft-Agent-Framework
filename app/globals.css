@@ -24,3 +24,18 @@ body {
   color: var(--foreground);
   font-family: Arial, Helvetica, sans-serif;
 }
+
+html,
+body {
+  height: 100%;
+  margin: 0;
+  background: #fff;
+}
+
+main {
+  height: 100vh;
+}
+
+.copilotKitChat {
+  height: 100%;
+}
