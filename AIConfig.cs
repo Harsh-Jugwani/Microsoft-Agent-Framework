@@ -1,26 +1,15 @@
-using Azure;
-
 namespace Microsoft_Agent_Framework;
 
 public static class AIConfig
 {
-    private static readonly Lazy<(Uri Endpoint, AzureKeyCredential KeyCredential)> s_values =
-        new(() =>
-        {
-            var endpoint = Environment.GetEnvironmentVariable("OPENAI_ENDPOINT");
-            var key = Environment.GetEnvironmentVariable("GITHUB_TOKEN");
+    public static string GeminiKey =>
+        Environment.GetEnvironmentVariable("GEMINI_KEY")
+        ?? throw new InvalidOperationException(
+            "GEMINI_KEY environment variable is not set.");
 
-            if (string.IsNullOrWhiteSpace(endpoint) || string.IsNullOrWhiteSpace(key))
-            {
-                throw new InvalidOperationException(
-                    "Environment variables 'OPENAI_ENDPOINT' and 'GITHUB_TOKEN' must be set.");
-            }
+    public static Uri Endpoint =>
+        new Uri("https://generativelanguage.googleapis.com/v1beta/openai/");
 
-            return (new Uri(endpoint), new AzureKeyCredential(key));
-        }, isThreadSafe: true);
-
-    public static Uri Endpoint => s_values.Value.Endpoint;
-    public static AzureKeyCredential KeyCredential => s_values.Value.KeyCredential;
-    public static string ModelDeployment => "gpt-4o";
-    public static (Uri Endpoint, AzureKeyCredential KeyCredential) GetValues() => s_values.Value;
+    public static string Model =>
+        "gemini-3.6-flash";
 }

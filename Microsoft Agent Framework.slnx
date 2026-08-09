@@ -1,3 +1,4 @@
 <Solution>
+  <Project Path="../Microsoft-Agent-Framework.Api/Microsoft-Agent-Framework.Api.csproj" Id="ab13e82b-c2b1-4bda-85a2-4e0d7c844eb7" />
   <Project Path="Microsoft Agent Framework.csproj" />
 </Solution>
