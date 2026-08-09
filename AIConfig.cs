@@ -11,5 +11,5 @@ public static class AIConfig
         new Uri("https://generativelanguage.googleapis.com/v1beta/openai/");
 
     public static string Model =>
-        "gemini-3.6-flash";
+        "gemini-2.5-flash-lite";
 }
